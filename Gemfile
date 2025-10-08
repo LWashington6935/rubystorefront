@@ -58,4 +58,4 @@ end
 
 gem "dotenv-rails", "~> 3.1", groups: [:development, :test]
 
-gem "httparty", "~> 0.23.1"
+gem "httparty", "~> 0.23.2"
